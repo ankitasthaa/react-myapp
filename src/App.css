@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.light_btn {
+  background-color: orange;
+  /* tailwind class- @apply */
+  /* @apply bg-amber-400 px-4 py-2; */
+  @apply hover:bg-amber-300;
+  @apply active:bg-amber-500 active:shadow-2xl;
+}
+
+.dark_btn {
+  @apply bg-blue-400 px-4 py-2;
+  @apply hover:bg-blue-300;
+  @apply active:bg-blue-500 active:shadow-2xl;
+}

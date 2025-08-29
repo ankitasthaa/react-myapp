@@ -1,0 +1,70 @@
+import React from "react";
+import {
+  BiCart,
+  BiLogIn,
+  BiSearch,
+  BiSearchAlt,
+  BiSearchAlt2,
+} from "react-icons/bi";
+import { BsPersonPlus } from "react-icons/bs";
+import { Link } from "react-router-dom";
+
+const Header = () => {
+  return (
+    <>
+      <header className="bg-slate-800 text-slate-50">
+        <nav className="md:grid grid-cols-4">
+          <h1 className="col-span-1 text-slate-100 text-center hover:font-bold cursor pointer flex items-center justify-center">
+            Kathford Store
+          </h1>
+          <div className="col-span-2 flex items-center px-5 py-2">
+            <input
+              type="search"
+              className="bg-slate-200 border-0 outline-0 text-slate-700 px-2 h-full w-full rounded-l-md"
+            />
+            <button className="bg-slate-500 h-full p-2 rounded-r-md hover:bg-slate-400 active:bg-slate-600">
+              <BiSearchAlt2></BiSearchAlt2>
+            </button>
+          </div>
+          <div className="col-span-1 flex justify-evenly items-center">
+            <Link to={"/login"}>
+              <BiLogIn />
+            </Link>
+            <Link to={"/register"}>
+              <BsPersonPlus />
+            </Link>
+            <Link to={"/cart"}>
+              <BiCart />
+            </Link>
+          </div>
+        </nav>
+        <menu className="flex justify-evenly py-2">
+          <li className="hover:underline hover:font-bold text-xl cursor-pointer">
+            HOME
+          </li>
+          <Link to={"/about"}>
+            <li className="hover:underline hover:font-bold text-xl cursor-pointer">
+              ABOUT
+            </li>
+          </Link>
+          <li className="hover:underline hover:font-bold text-xl cursor-pointer">
+            PRODUCTS
+          </li>
+          <li className="hover:underline hover:font-bold text-xl cursor-pointer">
+            SERVICES
+          </li>
+          <li className="hover:underline hover:font-bold text-xl cursor-pointer">
+            BLOGS
+          </li>
+          <Link to={"/contact"}>
+            <li className="hover:underline hover:font-bold text-xl cursor-pointer">
+              CONTACT
+            </li>
+          </Link>
+        </menu>
+      </header>
+    </>
+  );
+};
+
+export default Header;
