@@ -8,6 +8,8 @@ import Contact from "./pages/Contact";
 import Counter from "./pages/test/Counter";
 import Room from "./pages/test/Room";
 import DataFetch from "./pages/test/DataFetch";
+import Product from "./pages/test/Product";
+import ReduxCounter from "./pages/redux/ReduxCounter";
 
 const MyRoute = () => {
   return (
@@ -20,6 +22,8 @@ const MyRoute = () => {
           <Route path="/counter" element={<Counter />} />
           <Route path="/room" element={<Room />} />
           <Route path="/datafetch" element={<DataFetch />} />
+          <Route path="/data" element={<Product />}></Route>
+          <Route path="reduxcounter" element={<ReduxCounter />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
